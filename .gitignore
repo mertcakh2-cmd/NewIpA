@@ -1,0 +1,8 @@
+.build/
+build/
+Payload/
+dist/
+*.ipa
+*.xip
+*.xcodeproj/
+xtool/
